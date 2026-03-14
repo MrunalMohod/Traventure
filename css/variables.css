@@ -1,0 +1,47 @@
+/* Traventure Design System */
+:root {
+  /* Branding Colors */
+  --color-primary: #0f172a;       /* Deep Navy */
+  --color-primary-light: #1e293b; /* Lighter Navy */
+  --color-accent: #f97316;        /* Vibrant Orange */
+  --color-accent-hover: #ea580c;
+  
+  /* Text Colors */
+  --text-main: #f8fafc;           /* White-ish */
+  --text-muted: #94a3b8;          /* Gray */
+  --text-dark: #1e293b;           /* Dark text for white backgrounds */
+
+  /* Backgrounds */
+  --bg-body: #020617;             /* Very Dark Blue */
+  --bg-card: rgba(30, 41, 59, 0.7); /* Glassmorphism Base */
+  --bg-glass: rgba(255, 255, 255, 0.05);
+  
+  /* Gradients */
+  --gradient-main: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --gradient-accent: linear-gradient(135deg, #f97316 0%, #db2777 100%);
+  
+  /* Fonts */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 3rem;
+  
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-glow: 0 0 20px rgba(249, 115, 22, 0.3);
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
